@@ -1,1 +1,30 @@
-this is first test file
+#1 Initialization of Git repo in a folder - 1st time task
+git init
+
+#2 Adding my default branch as "main"
+git branch -M main - 1st time task
+
+#3 Adding public url for project - 1st time task
+git remote add origin https://github.com/axtionable-saas/cloudtrain-devops-p1.git
+
+#4 Adding files in staging area
+git add test-file-1.txt
+git add test-file-2.txt
+git add .
+
+#5 Committing the changes to local repo
+git commit -m "I haved added files"
+
+#6 Pushing to Public repo
+git push -u origin main
+git config --global user.name "Your Name"
+git config --global user.email "your_email@example.com"
+
+#7 Viewing branches
+git branch
+
+#8 Create a new branch
+git branch feature/updating-codes
+
+#9 Switching to new branch is called doing a "checkout"
+git checkout feature/updating-codes
